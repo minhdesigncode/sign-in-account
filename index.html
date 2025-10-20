@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng Ký / Đăng Nhập</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-box">
+        <form id="login-form" class="form-group active">
+          <h2>Đăng Nhập</h2>
+          <input type="email" id="login-email" placeholder="Email" required />
+          <input
+            type="password"
+            id="login-password"
+            placeholder="Mật khẩu"
+            required
+          />
+          <button type="submit">Đăng Nhập</button>
+          <p>
+            Chưa có tài khoản?
+            <span id="switch-to-signup" class="switch-link">Đăng ký ngay</span>
+          </p>
+        </form>
+
+        <form id="signup-form" class="form-group hidden">
+          <h2>Đăng Ký</h2>
+          <input
+            type="text"
+            id="signup-name"
+            placeholder="Tên của bạn"
+            required
+          />
+          <input type="email" id="signup-email" placeholder="Email" required />
+          <input
+            type="password"
+            id="signup-password"
+            placeholder="Tạo Mật khẩu"
+            required
+          />
+          <button type="submit">Đăng Ký</button>
+          <p>
+            Đã có tài khoản?
+            <span id="switch-to-login" class="switch-link">Đăng nhập</span>
+          </p>
+        </form>
+
+        <div id="message" class="message"></div>
+      </div>
+
+      <button id="logout-button" class="hidden">Đăng Xuất</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
